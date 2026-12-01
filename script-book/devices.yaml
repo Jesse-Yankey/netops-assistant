@@ -1,0 +1,68 @@
+# devices.yaml
+# Inventory of network devices this toolkit will talk to.
+#
+# device_type follows Netmiko's naming convention for SSH (used by ssh_tools.py):
+#   cisco_ios, cisco_nxos, cisco_xr, juniper_junos, arista_eos,
+#   huawei, fortinet, mikrotik_routeros, hp_comware, etc.
+#
+# snmp_version: "2c" or "3"
+# For SNMPv2c only "community" is needed.
+# For SNMPv3, fill in the v3 fields and leave "community" blank.
+
+devices:
+  - name: ONYX-SW1-BRR
+    host: 192.168.10.250
+    device_type: generic_termserver
+    snmp_version: "2c"
+    community: switchback
+    ssh_username: admin
+    ssh_password: "admin"
+
+  - name: ONYX-SW2-NW
+    host: 192.168.10.245
+    device_type: generic_termserver
+    snmp_version: "2c"
+    community: switchback
+    ssh_username: admin
+    ssh_password: "admin"
+
+  - name: RUBY-SW1-PAA
+    host: 192.168.10.248
+    device_type: generic_termserver
+    snmp_version: "2c"
+    community: switchback
+    ssh_username: admin
+    ssh_password: "admin"
+
+  - name: RUBY-SW2-REC
+    host: 192.168.10.249
+    device_type: generic_termserver
+    snmp_version: "2c"
+    community: switchback
+    ssh_username: admin
+    ssh_password: "admin"
+
+  - name: RUBY-SW3-APP
+    host: 192.168.10.247
+    device_type: generic_termserver
+    snmp_version: "2c"
+    community: switchback
+    ssh_username: admin
+    ssh_password: "admin"
+
+  - name: RUBY-SW4-APP
+    host: 192.168.10.246
+    device_type: generic_termserver
+    snmp_version: "2c"
+    community: switchback
+    ssh_username: admin
+    ssh_password: "admin"
+
+  - name: DC-SW2-HRP
+    host: 192.168.10.252
+    device_type: generic_termserver
+    snmp_version: "2c"
+    community: switchback
+    ssh_username: admin
+    ssh_password: "admin"
+
